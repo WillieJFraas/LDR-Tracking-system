@@ -5,10 +5,10 @@ Project Overview
 An experimental optical sensing and electromechanical control project developed for PHY3902 — Applied Physics Laboratory at the University of Ottawa. The project investigated the conversion of optical measurements into mechanical motion. A simplified single-axis prototype was successfully demonstrated under laboratory conditions.
 
 Individual Contributions
--Originated the experimental system design.
--Independently developed the embedded C/C++ software.
--Contributed to hardware integration, experimental testing and troubleshooting.
--Co-authored the final technical report.
+- Originated the experimental system design.
+- Independently developed the embedded C/C++ software.
+- Contributed to hardware integration, experimental testing and troubleshooting.
+- Co-authored the final technical report.
 
 Technical Competencies
 - Embedded C/C++ programming
