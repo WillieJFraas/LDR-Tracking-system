@@ -19,7 +19,7 @@ Technical Competencies
 - Hardware and software troubleshooting
 - Scientific documentation
 
-Experimental Results and Limitations
+# Experimental Results and Limitations 
 Bench testing demonstrated successful single-axis motion in response to optical inputs. Electrical, mechanical and laboratory resource constraints limited the scope of the final demonstration. The project provided practical experience in iterative design, prototype development and experimental validation.
 
 
