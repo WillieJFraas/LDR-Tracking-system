@@ -1,7 +1,7 @@
 # LDR-Tracking-system
 Optical Sensing and Electromechanical Control Prototype
 
-Project Overview
+# Project Overview
 An experimental optical sensing and electromechanical control project developed for PHY3902 — Applied Physics Laboratory at the University of Ottawa. The project investigated the conversion of optical measurements into mechanical motion. A simplified single-axis prototype was successfully demonstrated under laboratory conditions.
 
 Individual Contributions
